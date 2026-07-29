@@ -1,0 +1,9 @@
+[project]
+name = "agrolens"
+version = "0.1.0"
+description = "AgroLens project scaffold"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
